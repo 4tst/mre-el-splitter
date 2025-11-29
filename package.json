@@ -1,0 +1,35 @@
+{
+  "name": "nuxt-tmpl",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=21.0.0 <25.0.0"
+  },
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@nuxt/eslint": "1.10.0",
+    "@nuxt/icon": "2.1.0",
+    "@nuxt/image": "1.11.0",
+    "@nuxt/test-utils": "3.20.1",
+    "better-sqlite3": "^12.4.1",
+    "eslint": "^9.39.1",
+    "nuxt": "^4.2.1",
+    "vue": "^3.5.22",
+    "vue-router": "^4.6.3"
+  },
+  "devDependencies": {
+    "@element-plus/nuxt": "^1.1.4",
+    "@nuxtjs/i18n": "^10.2.0",
+    "@nuxtjs/stylelint-module": "^5.2.1",
+    "@pinia/nuxt": "^0.11.2",
+    "@vueuse/nuxt": "^14.0.0",
+    "dayjs-nuxt": "^2.1.11",
+    "nuxt-lodash": "^2.5.3"
+  }
+}
