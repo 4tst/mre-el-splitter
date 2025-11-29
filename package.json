@@ -13,23 +13,34 @@
     "postinstall": "nuxt prepare"
   },
   "dependencies": {
+    "@imengyu/vue3-context-menu": "^1.5.2",
     "@nuxt/eslint": "1.10.0",
     "@nuxt/icon": "2.1.0",
     "@nuxt/image": "1.11.0",
     "@nuxt/test-utils": "3.20.1",
     "better-sqlite3": "^12.4.1",
+    "dayjs": "^1.11.19",
+    "element-plus": "^2.11.9",
     "eslint": "^9.39.1",
     "nuxt": "^4.2.1",
+    "uuid": "^13.0.0",
     "vue": "^3.5.22",
     "vue-router": "^4.6.3"
   },
   "devDependencies": {
     "@element-plus/nuxt": "^1.1.4",
+    "@iconify-json/lets-icons": "^1.2.2",
+    "@iconify-json/material-symbols-light": "^1.2.48",
+    "@iconify-json/ph": "^1.2.2",
     "@nuxtjs/i18n": "^10.2.0",
     "@nuxtjs/stylelint-module": "^5.2.1",
     "@pinia/nuxt": "^0.11.2",
+    "@unocss/nuxt": "^66.5.9",
     "@vueuse/nuxt": "^14.0.0",
     "dayjs-nuxt": "^2.1.11",
-    "nuxt-lodash": "^2.5.3"
+    "nuxt-lodash": "^2.5.3",
+    "unocss": "^66.5.9",
+    "unplugin-icons": "^22.5.0",
+    "unplugin-vue-components": "^30.0.0"
   }
 }
